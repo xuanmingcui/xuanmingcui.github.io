@@ -20,6 +20,10 @@ Email: xuanming.cui (at) ucf.edu
 
 (\* Equal Contr.)
 
+- *A Closer Look at Dynamic Scene Graph Generation In the Era of Multimodal Large Language Models*  
+&nbsp;&nbsp; **Xuanming Cui**, Jaiminkumar Ashokbhai Bhoi, Chionh Wei Peng, Adriel Kuek, Ser Nam Lim
+&nbsp;&nbsp; **NeurIPS 2026**
+
 - *Think Then Embed: Generative context improves multimodal embedding*  
 &nbsp;&nbsp; **Xuanming Cui**\*, Jianpeng Cheng*, Hong-you Chen, Satya Narayan Shukla,  
 &nbsp;&nbsp; Abhijeet Awasthi, Xichen Pan, Chaitanya Ahuja, Shlok Kumar Mishra,  
