@@ -6,7 +6,7 @@ layout: default
 
 <img class="profile-picture" src="IMG_3001.png">
 
-Hi! I am Xuanming Cui, a 3rd year Computer Science PhD student at University of Central Florida with Dr.Ser-nam Lim. My research interest is in knowledge representation, neuro-symbolic methods, reasoning, and multimodal content understanding.  
+Hi! I am Xuanming Cui, a 4th year Computer Science PhD student at University of Central Florida with Dr.Ser-nam Lim. My research interest is in knowledge representation, neuro-symbolic methods, reasoning, and multimodal content understanding.  
   
 Email: xuanming.cui (at) ucf.edu
 
@@ -19,6 +19,15 @@ Email: xuanming.cui (at) ucf.edu
 ## Publications 
 
 (\* Equal Contr.)
+
+- *MoEMB: Scaling Universal Multimodal Embeddings with Efficient Mixture-of-Experts Models*  
+&nbsp;&nbsp; **Xuanming Cui**\, Shlok Kumar Mishra, Wentao Bao, Aashu Singh,  
+&nbsp;&nbsp; Zihao Wang, Xiangjun Fan, Jun Xiao, Ser-Nam Lim, Jianpeng Cheng  
+&nbsp;&nbsp; **ICLR 2027**
+
+- *Learning Generative Knowledge Graph Completion via Path Supervision from Link Predictors*  
+&nbsp;&nbsp; **Xuanming Cui**\, Chionh Wei Peng, Adriel Kuek, Ser-Nam Lim  
+&nbsp;&nbsp; **ICLR 2027**
 
 - *A Closer Look at Dynamic Scene Graph Generation In the Era of Multimodal Large Language Models*  
 &nbsp;&nbsp; **Xuanming Cui**, Jaiminkumar Ashokbhai Bhoi, Chionh Wei Peng, Adriel Kuek, Ser Nam Lim       
